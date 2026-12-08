@@ -12,7 +12,7 @@ psycopg2-binary
 psycopg[binary]
 httpx
 numpy
-scikit-learn==1.8.0  # Matches the installed legacy model.joblib training version.
+scikit-learn==1.9.1  # Matches the installed legacy model.joblib training version.
 pandas
 joblib
 groq
